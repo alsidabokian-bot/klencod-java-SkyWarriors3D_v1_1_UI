@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(skywarriors CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(native-lib SHARED engine.cpp)
+target_link_libraries(native-lib GLESv3 log)
